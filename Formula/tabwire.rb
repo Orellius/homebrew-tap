@@ -1,20 +1,20 @@
 class Tabwire < Formula
   desc "Cross-browser Rust MCP server and CLI for AI agents with Zero-Infobar Fast Path"
   homepage "https://github.com/Orellius/tabwire"
-  version "0.6.0"
+  version "0.6.1"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/Orellius/tabwire/releases/download/v0.6.0/tabwire-v0.6.0-darwin-arm64.tar.gz"
-      sha256 "c2d91bf1ce876c9263a0c607c828a43ca4df3f0ff84549a9bbb6f0d39b1f0a5a"
+      url "https://github.com/Orellius/tabwire/releases/download/v0.6.1/tabwire-v0.6.1-darwin-arm64.tar.gz"
+      sha256 "a7cbfd8db193eac7a41497f6b1b8fc8b242242bde1532dda171377a08adebfbd"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/Orellius/tabwire/releases/download/v0.6.0/tabwire-v0.6.0-linux-x86_64.tar.gz"
-      sha256 "54108837f8820544b55fae355a5f782dfb1dcb4fb05c03d8d08417107e97141e"
+      url "https://github.com/Orellius/tabwire/releases/download/v0.6.1/tabwire-v0.6.1-linux-x86_64.tar.gz"
+      sha256 "2eb695bcb1fb5168cb67fd0233fabe38bd8de911355d6a18048d7be71e295d97"
     end
   end
 
