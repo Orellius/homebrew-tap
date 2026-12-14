@@ -7,7 +7,7 @@ class Tabwire < Formula
   on_macos do
     on_arm do
       url "https://github.com/Orellius/tabwire/releases/download/v0.6.2/tabwire-v0.6.2-darwin-arm64.tar.gz"
-      sha256 "51d86a970dff7b09d1e3e05c42581beac7693a29e7eb801b621abf909ce7712c"
+      sha256 "62d0a876e048d08ba07b64d3d2b102388db71d7f708a1171e4ce0c758d3f178f"
     end
   end
 
