@@ -1,6 +1,6 @@
 cask "mixbar" do
-  version "1.2.4"
-  sha256 "5c5998acfb59587fafe512ba1327b605885f91e21b109d2f8ff12f8e40f2baf0"
+  version "1.2.5"
+  sha256 "070d9575bbf0baec072b8a9a04b6511354f8fb825050bea958e385a3e7a198e7"
 
   url "https://github.com/Orellius/mixbar/releases/download/v#{version}/MixBar-v#{version}.zip"
   name "MixBar"
